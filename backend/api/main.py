@@ -7,7 +7,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from backend.services.ids_pipeline import IDSPipelineService
 
 # Global pipeline instance
-pipeline = IDSPipelineService(interface_index=12, model_dir="models/model B")
+pipeline = IDSPipelineService(interface_index=13, model_dir="models/model B")
 connected_clients = set()
 main_event_loop = None
 
